@@ -2,17 +2,11 @@
 
 A collaborative Node.js lab for 5 team members.
 
+## Team Roster
 
-
-\## Team Roster
-
-\* Maintainer: Anferl Lee Sugay
-
-\* QA Lead: Hugh Juan Pungtilan
-
-\* Developer: Cathlei Nea Marie Sanvictores
-
-\* Contributor: Jico Aruelo
-
-\* DevOps: Kent Cercenia
+* Maintainer: Anferl Lee Sugay
+* QA Lead: Hugh Juan Pungtilan
+* Developer: Cathlei Nea Marie Sanvictores
+* Contributor: Jico Aruelo
+* DevOps: Kent Cercenia
 
